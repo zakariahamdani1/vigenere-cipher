@@ -1,38 +1,115 @@
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
 .App {
   text-align: center;
+  width: 40%;
+  border: 2px solid red;
+  border-radius: 10px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #20316A;
+  min-width: 240px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App h1 {
+  background-color: #eee;
+  width: 80%;
+  color: #20316A;
+  border: 2px solid orangered;
+  border-radius: 5px;
+  margin: 10px auto;
+  padding: 15px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.App textarea {
+  width: 80%;
+  height: 200px;
+  display: block;
+  margin: 10px auto;
+  font-size: 1.4em;
+  font-family: Arial, Helvetica, sans-serif;
+  resize: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+.App input {
+  display: inline-block;
+  width: 60%;
+  font-size: 1.4em;
+  margin: 10px auto;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 5px;
+  outline: none;
+}
+
+.App span {
+  color: aliceblue;
+  font-size: 1.3em;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 10px;
+}
+
+.App .btn {
+  display: block;
+}
+
+.App .btn button {
+  width: 20%;
+  margin: 10px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.3em;
+  padding: 5px;
+  border: 2px solid orangered;
+  background-color:  #20316A;
+  color: #eee;
+  border-radius: 5px;
+}
+
+.App .btn button:hover {
+  cursor: pointer;
+  color: #222;
+  background-color: #5069bd;
+  text-shadow: 2px 2px 4px #eee;
+}
+
+.App textarea:focus {
+  border: 2px solid orangered;
+}
+
+.App input:focus {
+  border: 2px solid orangered;
+}
+
+.App p {
+  width: 80%;
+  padding: 10px;
+  margin: 10px auto;
+  font-size: 1.4em;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 2px solid orangered;
+  background-color: #eee;
+  border-radius: 5px;
+  word-break: break-all;
+}
+
+@media  screen and (max-width:1040px) {
+  .App {
+    width: 80%;
+  }
+  .App h1 {
+    font-size: 1.1em;
+    width: 80%;
+  }
+
+  .App .btn button {
+    width: 30%;
+    font-size: 0.8em;
+    display: block;
+    margin: 5px auto;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
